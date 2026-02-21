@@ -1,0 +1,7 @@
+pandas
+requests
+yfinance
+duckdb
+dbt-duckdb
+plotly
+nbformat

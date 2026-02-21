@@ -1,0 +1,25 @@
+# --- Databases and Data ---
+# We ignore the .db file because it is large and contains raw data
+*.db
+*.csv
+*.json
+
+# --- Python & Environments ---
+# Ignores the compiled Python code and local environments
+__pycache__/
+*.py[cod]
+.env
+venv/
+.conda/
+.ipynb_checkpoints/
+
+# --- dbt specific ---
+# dbt generates these every time you run it; they don't belong on GitHub
+target/
+dbt_packages/
+logs/
+
+# --- Editor & System ---
+# Keep your personal editor settings and Mac system files private
+.vscode/
+.DS_Store

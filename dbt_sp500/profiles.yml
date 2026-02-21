@@ -1,0 +1,7 @@
+dbt_sp500:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../db/sp500_market_data.db  # This points exactly to the database file we created earlier!
+      threads: 4
